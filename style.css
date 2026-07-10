@@ -371,14 +371,27 @@ body {
 /* Tablets and Mobile Screens Framework */
 @media (max-width: 991px) {
     .navbar {
-        padding: 20px 5%;
+        padding: 20px 4%;
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
     }
     
+    /* 🚀 FIX: Inquire Now button ko mobile standard par perfectly compress kiya taaki break na ho */
     .btn-nav {
         order: 1;
-        margin-right: 15px;
-        padding: 8px 15px;
-        font-size: 12px;
+        margin-left: auto !important;
+        margin-right: 15px !important;
+        padding: 8px 14px !important;
+        font-size: 11px !important;
+        white-space: nowrap !important; /* Forces text to stay in 1 single line */
+        letter-spacing: 0.5px !important;
+    }
+
+    /* Logo size standard update for mobile spacing structure */
+    .logo {
+        font-size: 16px !important;
+        letter-spacing: 1px !important;
     }
 
     .hamburger {
@@ -437,21 +450,22 @@ body {
         transform: scale(1.05);
     }
 
-    /* 🔥 SPECIAL FIX: Premium Gold Badge Style for Contact Link */
+    /* Premium Gold Badge Style for Contact Link Inside Menu */
     .nav-links li:last-child a {
         color: #ffffff !important;
-        background-color: #c5a880;
-        border-radius: 15px;
-        padding: 12px 25px;
+        background-color: #c5a880 !important;
+        border-radius: 5px !important;
+        padding: 12px 25px !important;
         text-shadow: none !important;
-        box-shadow: 0 4px 15px rgba(197, 168, 128, 0.3);
+        box-shadow: 0 4px 15px rgba(197, 168, 128, 0.3) !important;
+        display: inline-block;
     }
 
     /* Contact Link Active Tap state color inversion */
     .nav-links li:last-child a:hover,
     .nav-links li:last-child a:active,
     .nav-links li:last-child a:focus {
-        background-color: #b3966e;
+        background-color: #b3966e !important;
         color: #0b0b0b !important;
         transform: scale(1.03);
     }
@@ -476,6 +490,20 @@ body {
         font-size: 38px; 
     }
 
+    /* Mobile par grid layout ke edges takrane se bachane aur center karne ke liye */
+    .properties-section, 
+    .properties-grid {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    .property-card {
+        width: 100% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
     .contact-container {
         grid-template-columns: 1fr; 
         gap: 30px;
@@ -492,8 +520,15 @@ body {
         padding: 15px 4%;
     }
     
+    /* 🚀 Extra Small Phones par overlap control karne ke liye spacing adjustments */
     .logo {
-        font-size: 18px;
+        font-size: 14px !important;
+    }
+    
+    .btn-nav {
+        padding: 6px 10px !important;
+        font-size: 10px !important;
+        margin-right: 8px !important;
     }
 
     .hero-content h1 {
@@ -523,6 +558,6 @@ body {
     }
     
     .properties-section, .services-section, .contact-section {
-        padding: 60px 4%;
+        padding: 60px 20px !important;
     }
 }
